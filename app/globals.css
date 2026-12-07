@@ -223,7 +223,7 @@ h3 { font-size: clamp(2rem, 4vw, 4rem); line-height: 0.95; margin-bottom: 0; }
 .support-benefits-link { color: var(--paper); font-family: 'DM Mono', monospace; font-size: .68rem; letter-spacing: .06em; padding: .8rem 0; text-transform: uppercase; }
 .support-benefits-link span { color: var(--blue); margin-left: .4rem; }
 .support-benefits-link:hover, .support-benefits-link:focus-visible { color: var(--blue); }
-.support-story { display: grid; gap: 3rem 7vw; grid-template-columns: 1.15fr .85fr; padding-bottom: 10rem; }
+.support-story { display: grid; gap: 3rem 7vw; grid-template-columns: 1.15fr .85fr; padding-bottom: 5rem; }
 .support-story-photo { overflow: hidden; position: relative; }
 .support-story-photo img { object-fit: cover; }
 .support-story-photo--team { aspect-ratio: 1.25; }
@@ -251,6 +251,8 @@ h3 { font-size: clamp(2rem, 4vw, 4rem); line-height: 0.95; margin-bottom: 0; }
 .support-contact h2 { max-width: 850px; }
 .support-contact-copy { color: #b9b9b5; font-size: 1.1rem; line-height: 1.65; max-width: 570px; }
 .support-contact-links { align-items: center; display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; margin-top: 2.5rem; }
+.support-instagram-link { background: linear-gradient(#111, #111) padding-box, linear-gradient(90deg, #feda75, #fa7e1e, #d62976, #b272ed, #8e9cff) border-box; border: 1px solid transparent; padding: .9rem 1.3rem; }
+.support-instagram-link span { background: linear-gradient(90deg, #feda75, #fa7e1e, #d62976, #b272ed, #8e9cff); background-clip: text; color: transparent; }
 .support-contact h2 { color: var(--blue); }
 .support-contact-layout { align-items: center; display: grid; gap: 4rem; grid-template-columns: 1fr 1fr; margin: 0 auto; max-width: calc(var(--max-width) - 14vw); }
 .support-contact-media { overflow: hidden; }
@@ -451,7 +453,7 @@ h3 { font-size: clamp(2rem, 4vw, 4rem); line-height: 0.95; margin-bottom: 0; }
   .footer-copyright { text-align: left; }
   .support-hero { display: block; min-height: auto; padding-bottom: 7rem; padding-top: 6.5rem; }
   .support-hero-copy { margin-top: 3rem; }
-  .support-story { display: flex; flex-direction: column; gap: 2rem; padding-bottom: 7rem; }
+  .support-story { display: flex; flex-direction: column; gap: 2rem; padding-bottom: 3.5rem; }
   .support-story-photo--team, .support-story-photo--rover { width: 100%; }
   .support-story-copy { align-self: auto; padding: 1rem 0; }
   .support-story-caption { align-self: flex-start; }

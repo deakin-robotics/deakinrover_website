@@ -81,7 +81,7 @@ export default function SupportPage() {
           <p className="support-contact-copy">Interested in supporting the team? We welcome conversations about sponsorship, equipment, technical expertise and other ways to collaborate.</p>
           <div className="support-contact-links">
             <a className="button button--light" href="mailto:deakincompetitiverobotics@gmail.com">Email the team <span aria-hidden="true">↗</span></a>
-            <a className="text-link" href="https://instagram.com/deakinroverteam">Find us on Instagram <span aria-hidden="true">↗</span></a>
+            <a className="instagram-post-view support-instagram-link" href="https://instagram.com/deakinroverteam"><span>Find us on Instagram ↗</span></a>
           </div>
         </SupportReveal>
         <SupportReveal className="support-contact-media">
