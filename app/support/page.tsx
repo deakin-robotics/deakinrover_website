@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { SupportReveal } from "@/app/support/_components/support-reveal";
+import { ContactModalTrigger } from "@/app/support/_components/contact-modal";
 
 export const metadata: Metadata = {
   title: "Support | Deakin Rover Team",
@@ -27,7 +28,7 @@ export default function SupportPage() {
         <SupportReveal className="support-hero-intro" delay={0.12} fade>
           <p className="support-hero-copy">Partner with a student team bringing space robotics to life, from the workshop to the Australian Rover Challenge.</p>
           <div className="support-hero-actions">
-            <a className="button button--light" href="mailto:deakincompetitiverobotics@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+            <ContactModalTrigger className="button button--light">Get in touch <span aria-hidden="true">↗</span></ContactModalTrigger>
             <a className="support-benefits-link" href="#benefits">Explore partnerships <span aria-hidden="true">↓</span></a>
           </div>
         </SupportReveal>
@@ -80,7 +81,7 @@ export default function SupportPage() {
           <h2>Let’s build something together.</h2>
           <p className="support-contact-copy">Interested in supporting the team? We welcome conversations about sponsorship, equipment, technical expertise and other ways to collaborate.</p>
           <div className="support-contact-links">
-            <a className="button button--light" href="mailto:deakincompetitiverobotics@gmail.com">Email the team <span aria-hidden="true">↗</span></a>
+            <ContactModalTrigger className="button button--light">Email the team <span aria-hidden="true">↗</span></ContactModalTrigger>
             <a className="instagram-post-view support-instagram-link" href="https://instagram.com/deakinroverteam"><span>Find us on Instagram ↗</span></a>
           </div>
         </SupportReveal>
