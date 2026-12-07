@@ -29,7 +29,7 @@ export default function SupportPage() {
           <p className="support-hero-copy">Partner with a student team bringing space robotics to life, from the workshop to the Australian Rover Challenge.</p>
           <div className="support-hero-actions">
             <ContactModalTrigger className="button button--light">Get in touch <span aria-hidden="true">↗</span></ContactModalTrigger>
-            <a className="support-benefits-link" href="#benefits">Explore partnerships <span aria-hidden="true">↓</span></a>
+            <a className="support-benefits-link" href="#support-levels-title">Explore partnerships <span aria-hidden="true">↓</span></a>
           </div>
         </SupportReveal>
       </section>
@@ -45,7 +45,7 @@ export default function SupportPage() {
         </SupportReveal>
       </section>
 
-      <section className="support-levels page-section" id="benefits" aria-labelledby="support-levels-title">
+      <section className="support-levels page-section" aria-labelledby="support-levels-title">
         <SupportReveal className="support-levels-heading">
           <p className="eyebrow">02 / Partnership levels</p>
           <h2 id="support-levels-title">Find your place on <span>the team.</span></h2>

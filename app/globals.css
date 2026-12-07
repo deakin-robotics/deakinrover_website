@@ -234,6 +234,7 @@ h3 { font-size: clamp(2rem, 4vw, 4rem); line-height: 0.95; margin-bottom: 0; }
 .support-story-caption { align-self: end; color: var(--muted); font-family: 'DM Mono', monospace; font-size: .65rem; grid-column: 1; grid-row: 2; letter-spacing: .06em; margin: 0; text-transform: uppercase; }
 .support-levels { padding-bottom: 10rem; padding-top: 10rem; scroll-margin-top: 5rem; }
 .support-levels-heading { margin-bottom: 4rem; }
+.support-levels-heading h2 { scroll-margin-top: 5.5rem; }
 .support-levels-heading h2 span { color: var(--orange); }
 .support-levels-heading > p:not(.eyebrow), .support-levels-note { color: #b9b9b5; line-height: 1.7; max-width: 700px; }
 .support-levels-grid { border-top: 1px solid #353535; }
