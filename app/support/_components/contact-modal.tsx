@@ -1,6 +1,6 @@
 "use client";
 
-import { type FormEvent, type ReactNode, useRef, useState } from "react";
+import { type ReactNode, useRef, useState } from "react";
 
 const tiers = ["Affiliate Partner (non-financial)", "Supporting Partner ($5,000–$10,000)", "Sustaining Partner ($25,000)", "Tailored or hybrid partnership"];
 const budgets = ["Non-financial contribution", "Under $5,000", "$5,000–$10,000", "$10,000–$25,000", "$25,000+", "Prefer to discuss"];
@@ -9,26 +9,33 @@ export function ContactModalTrigger({ children, className }: { children: ReactNo
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
 
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  const access_key = process.env.NEXT_PUBLIC_WEB3FORM_ACCESS_KEY;
+
+  const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setStatus("sending");
+
     const form = event.currentTarget;
     const formData = new FormData(form);
-    const payload = Object.fromEntries(formData.entries());
+    formData.append("access_key", access_key ?? "");
+
     try {
-      const response = await fetch("https://formsubmit.co/ajax/deakincompetitiverobotics@gmail.com", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(payload),
+        body: formData,
       });
-      const result = await response.json();
-      if (!response.ok || result.success === false) throw new Error("Submission failed");
-      setStatus("success");
-      form.reset();
+      const data = await response.json();
+
+      if (data.success) {
+        form.reset();
+        setStatus("success");
+      } else {
+        setStatus("error");
+      }
     } catch {
       setStatus("error");
     }
-  }
+  };
 
   return <>
     <button className={className} type="button" onClick={() => { setStatus("idle"); dialogRef.current?.showModal(); }}>{children}</button>
@@ -39,8 +46,8 @@ export function ContactModalTrigger({ children, className }: { children: ReactNo
           <p className="eyebrow">Partnerships / Deakin Rover</p>
           <h2 id="contact-dialog-title">Let’s connect.</h2>
           <p className="contact-dialog-intro">Tell us a little about your organisation and how you’d like to work with the team.</p>
-          <form className="contact-form" onSubmit={handleSubmit}>
-            <input type="hidden" name="_subject" value="New Deakin Rover partnership inquiry" />
+          <form className="contact-form" onSubmit={onSubmit}>
+            <input type="hidden" name="subject" value="New Deakin Rover partnership inquiry" />
             <label>Company / organisation <span>*</span><input autoComplete="organization" name="companyName" required /></label>
             <label>Contact person <span>*</span><input autoComplete="name" name="contactName" required /></label>
             <div className="contact-form-row">
