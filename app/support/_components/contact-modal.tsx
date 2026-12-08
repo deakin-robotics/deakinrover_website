@@ -38,8 +38,8 @@ export function ContactModalTrigger({ children, className }: { children: ReactNo
   };
 
   return <>
-    <button className={className} type="button" onClick={() => { setStatus("idle"); dialogRef.current?.showModal(); }}>{children}</button>
-    <dialog className="contact-dialog" ref={dialogRef} aria-labelledby="contact-dialog-title" onClick={(event) => { if (event.target === dialogRef.current) dialogRef.current?.close(); }}>
+    <button className={className} type="button" onClick={() => dialogRef.current?.showModal()}>{children}</button>
+    <dialog className="contact-dialog" ref={dialogRef} aria-labelledby="contact-dialog-title" onClose={() => setStatus((current) => current === "sending" ? current : "idle")} onClick={(event) => { if (event.target === dialogRef.current) dialogRef.current?.close(); }}>
       <div className="contact-dialog-panel">
         <button className="contact-dialog-close" type="button" aria-label="Close contact form" onClick={() => dialogRef.current?.close()}>×</button>
         {status === "success" ? <div className="contact-form-result" role="status"><p className="eyebrow">Inquiry sent</p><h2 id="contact-dialog-title">Thank you.</h2><p>We’ve received your partnership inquiry and will be in touch.</p></div> : <>

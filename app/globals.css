@@ -269,7 +269,7 @@ h3 { font-size: clamp(2rem, 4vw, 4rem); line-height: 0.95; margin-bottom: 0; }
 .contact-form textarea { resize: vertical; }
 .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-color: var(--blue); outline: 1px solid var(--blue); }
 .contact-form-row { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
-.contact-form-submit { border: 0; cursor: pointer; justify-self: start; margin-top: .5rem; }
+.contact-form-submit { border: 0; cursor: pointer; justify-self: end; margin-top: .5rem; }
 .contact-form-submit:disabled { cursor: wait; opacity: .65; }
 .contact-form-error { color: #ff9a9a; line-height: 1.5; margin: 0; }
 .contact-form-result { padding: 4rem 0 2rem; }

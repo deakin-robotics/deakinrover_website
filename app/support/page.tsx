@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 };
 
 const partnershipLevels = [
-  { name: "Affiliate Partner", amount: "Non-financial contribution", contribution: ["Software licences, components and equipment", "Transport and logistics support", "Professional development opportunities"], benefits: ["Social media recognition", "Product use in a real engineering environment", "Student familiarity with your brand and products"] },
-  { name: "Supporting Partner", amount: "$5,000–$10,000", contribution: ["Mechanical and electrical systems", "Robotic arm and manipulation", "Autonomous and science analysis payloads"], benefits: ["All Affiliate benefits", "Logo on team uniforms and merchandise", "Access to students and visibility across the Deakin engineering community"] },
-  { name: "Sustaining Partner", amount: "$25,000", contribution: ["Year-round rover hardware upgrades", "Accommodation, freight and travel", "Engagement and community events"], benefits: ["All Supporting benefits", "Prominent logo on the rover, uniforms, banners and merchandise", "An integrated community and industry event promoting the team and partner"] },
+  { name: "Affiliate Partner", contribution: ["Software licences, components and equipment", "Transport and logistics support", "Professional development opportunities"], benefits: ["Social media recognition", "Product use in a real engineering environment", "Student familiarity with your brand and products"] },
+  { name: "Supporting Partner", contribution: ["Mechanical and electrical systems", "Robotic arm and manipulation", "Autonomous and science analysis payloads"], benefits: ["All Affiliate benefits", "Logo on team uniforms and merchandise", "Access to students and visibility across the Deakin engineering community"] },
+  { name: "Sustaining Partner", contribution: ["Year-round rover hardware upgrades", "Accommodation, freight and travel", "Engagement and community events"], benefits: ["All Supporting benefits", "Prominent logo on the rover, uniforms, banners and merchandise", "An integrated community and industry event promoting the team and partner"] },
 ];
 
 export default function SupportPage() {
@@ -56,7 +56,6 @@ export default function SupportPage() {
             <SupportReveal className="support-level" key={level.name}>
               <article>
                 <div className="support-level-title">
-                  <p className="support-level-amount">{level.amount}</p>
                   <h3>{level.name}</h3>
                 </div>
                 <div className="support-level-detail">
