@@ -36,7 +36,7 @@ export default function SupportPage() {
 
       <section className="support-story page-section" aria-labelledby="support-story-title">
         <SupportReveal className="support-story-photo support-story-photo--team">
-          <Image src="/assets/team/2026-borealis-team.jpg" alt="Deakin Rover Team with Borealis at the Australian Rover Challenge 2026" fill sizes="(max-width: 850px) 100vw, 56vw" />
+          <Image src="/assets/support/partnership-team.webp" alt="Deakin Rover robotic arm being assembled in the workshop" fill sizes="(max-width: 850px) 100vw, 56vw" unoptimized />
         </SupportReveal>
         <SupportReveal className="support-story-copy">
           <p className="eyebrow">01 / The team behind the rover</p>
